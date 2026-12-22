@@ -22,7 +22,7 @@ permissions:
 
 env:
   FAAC_REPOSITORY: FreewareAdvancedAudio/faac
-  FAAC_REF: faac-3.1
+  FAAC_REF: faac-3.1.1
 
 jobs:
   build:
@@ -96,7 +96,7 @@ jobs:
         if: inputs.release == true
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: faac-3.1
+          tag_name: faac-3.1.1
           name: FAAC Linux x86_64
           generate_release_notes: true
           files: |
